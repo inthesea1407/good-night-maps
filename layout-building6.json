@@ -1,0 +1,463 @@
+{
+  "map": "Good Night - 6-floor apartment building (building6)",
+  "units": "metres",
+  "up": "y",
+  "floors": 6,
+  "floor_height_m": 3,
+  "floor_base_y_m": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15
+  ],
+  "floor_names": [
+    "Floor1_Ground",
+    "Floor2_Level2",
+    "Floor3_Level3",
+    "Floor4_Level4",
+    "Floor5_Level5",
+    "Floor6_Level6"
+  ],
+  "floor_plan": "each floor is the same 8-room plan (ground-floor plan from rooms-out/layout.json), stacked by a Y offset only; floors 2-6 are instances of floor 1",
+  "ground_floor_rooms": [
+    {
+      "slot": "hallway",
+      "source_file": "3B-hallway.glb",
+      "position_m": [
+        0.4908,
+        -0.0329,
+        4.9294
+      ],
+      "rotation_deg_y": 0,
+      "scale_applied": 1,
+      "footprint_m": {
+        "x": [
+          0,
+          1.753
+        ],
+        "z": [
+          0,
+          8.31
+        ]
+      },
+      "real_height_m": 2.699,
+      "fits_floor_height": true,
+      "pokes_into_floor_above_m": 0
+    },
+    {
+      "slot": "runner-carpet",
+      "source_file": "3C-persian-malayer-runner-carpet.glb",
+      "position_m": [
+        0.8803,
+        0.0028,
+        4.148
+      ],
+      "rotation_deg_y": 90,
+      "scale_applied": 1,
+      "footprint_m": {
+        "x": [
+          0.35,
+          1.402
+        ],
+        "z": [
+          2.2,
+          6.097
+        ]
+      },
+      "real_height_m": 0.008,
+      "fits_floor_height": true,
+      "pokes_into_floor_above_m": 0
+    },
+    {
+      "slot": "living-room",
+      "source_file": "5B-white-modern-living-room.glb",
+      "position_m": [
+        -5.9052,
+        2.0399,
+        2.4603
+      ],
+      "rotation_deg_y": 0,
+      "scale_applied": 1,
+      "footprint_m": {
+        "x": [
+          -11.81,
+          0
+        ],
+        "z": [
+          0,
+          5.716
+        ]
+      },
+      "real_height_m": 6.726,
+      "fits_floor_height": false,
+      "pokes_into_floor_above_m": 3.726
+    },
+    {
+      "slot": "bedroom",
+      "source_file": "1B-minimalistic-modern-bedroom.glb",
+      "position_m": [
+        7.1638,
+        3.0936,
+        4.8675
+      ],
+      "rotation_deg_y": 0,
+      "scale_applied": 1,
+      "footprint_m": {
+        "x": [
+          1.75,
+          12.578
+        ],
+        "z": [
+          0,
+          7.865
+        ]
+      },
+      "real_height_m": 6.187,
+      "fits_floor_height": false,
+      "pokes_into_floor_above_m": 3.187
+    },
+    {
+      "slot": "bathroom",
+      "source_file": "2A-modern-bathroom.glb",
+      "position_m": [
+        -2.1747,
+        1.5012,
+        9.7438
+      ],
+      "rotation_deg_y": 0,
+      "scale_applied": 1,
+      "footprint_m": {
+        "x": [
+          -4.35,
+          0.001
+        ],
+        "z": [
+          5.72,
+          13.379
+        ]
+      },
+      "real_height_m": 3.002,
+      "fits_floor_height": true,
+      "pokes_into_floor_above_m": 0.002
+    },
+    {
+      "slot": "elevator",
+      "source_file": "4A-elevator-cab-interior-jnkm.glb",
+      "position_m": [
+        -3.5756,
+        0.1603,
+        10.9504
+      ],
+      "rotation_deg_y": 0,
+      "scale_applied": 1,
+      "footprint_m": {
+        "x": [
+          0,
+          2.222
+        ],
+        "z": [
+          8.31,
+          10.311
+        ]
+      },
+      "real_height_m": 2.7,
+      "fits_floor_height": true,
+      "pokes_into_floor_above_m": 0
+    },
+    {
+      "slot": "stairwell",
+      "source_file": "4B-victorian-edwardian-staircase.glb",
+      "position_m": [
+        4.4965,
+        0,
+        9.1202
+      ],
+      "rotation_deg_y": 0,
+      "scale_applied": 0.01,
+      "footprint_m": {
+        "x": [
+          2.42,
+          6.573
+        ],
+        "z": [
+          8.31,
+          9.93
+        ]
+      },
+      "real_height_m": 1.72,
+      "fits_floor_height": true,
+      "pokes_into_floor_above_m": 0
+    },
+    {
+      "slot": "kitchen",
+      "source_file": "82c35500aec347d2938ff7943900486f.glb",
+      "position_m": [
+        1.1376,
+        -0.0065,
+        -2.0989
+      ],
+      "rotation_deg_y": 0,
+      "scale_applied": 1,
+      "footprint_m": {
+        "x": [
+          -2.407,
+          4.158
+        ],
+        "z": [
+          -6.14,
+          0
+        ]
+      },
+      "real_height_m": 3.272,
+      "fits_floor_height": false,
+      "pokes_into_floor_above_m": 0.272
+    }
+  ],
+  "height_problems": [
+    "living-room: 6.726 m tall, 3.726 m above the 3.0 m floor line (goes into the floor above)",
+    "bedroom: 6.187 m tall, 3.187 m above the 3.0 m floor line (goes into the floor above)",
+    "kitchen: 3.272 m tall, 0.272 m above the 3.0 m floor line (goes into the floor above)"
+  ],
+  "placement_note": "Room models are only moved, rotated and uniformly scaled (stairwell 0.01 unit fix). Geometry and materials are not edited.",
+  "credits": [
+    "\"Modern Kitchen\" by Visthétique - https://sketchfab.com/3d-models/modern-kitchen-82c35500aec347d2938ff7943900486f - CC BY 4.0",
+    "skaljowsky - Hallway - https://sketchfab.com/3d-models/2d92cb7638104ef7b43cc18e046303c1 - CC BY 4.0",
+    "mfb64 - Persian Malayer Runner Carpet - https://sketchfab.com/3d-models/e93557d4dab344a9b4e19dd4579e3707 - CC BY 4.0",
+    "dylanheyes - White Modern Living Room - https://sketchfab.com/3d-models/afb8cb0cbee1488caf61471ef14041e9 - CC BY 4.0",
+    "dylanheyes - Minimalistic Modern Bedroom - https://sketchfab.com/3d-models/4f3db3cb57bd4bce886f7b9a13273a2f - CC BY 4.0",
+    "dylanheyes - Modern Bathroom - https://sketchfab.com/3d-models/9ba7e0a094694335bd8f4656611c0676 - CC BY 4.0",
+    "jnkmdesign (Josh Nelson) - JNKM Design Elevator Cab Interior - https://sketchfab.com/3d-models/be05f33b31dc4b4ebf7ad7ff4cea1631 - CC BY 4.0",
+    "dionstra - Classic Victorian Edwardian Gilded Age Staircase - https://sketchfab.com/3d-models/b52b19f31d144ee58d74e8b391b7b8a9 - CC BY 4.0"
+  ],
+  "settings_by_version": {
+    "res01": "PNG/JPEG kept, downscaled only if above cap; no mesh simplification; weld + dedup; 4096 cap",
+    "res02": "PNG/JPEG kept, cap 3072 px (no change in content: no source texture is above 1024 px)",
+    "res03": "PNG/JPEG kept, cap 2048 px (no change in content)",
+    "res04": "PNG/JPEG kept, cap 1536 px (no change in content)",
+    "res05": "PNG/JPEG kept, cap 1024 px (no change in content)",
+    "res06": "PNG/JPEG kept, textures downscaled to 768 px max side; no mesh simplification; quantization off",
+    "res07": "PNG/JPEG kept, textures downscaled to 512 px max side; no mesh simplification; quantization off",
+    "res08": "WebP textures (cap 384 px); meshopt sloppy simplification, keep 90% of triangles; KHR_mesh_quantization",
+    "res09": "WebP textures (cap 256 px); meshopt sloppy simplification, keep 75% of triangles; KHR_mesh_quantization",
+    "res10": "WebP textures (cap 192 px); meshopt sloppy simplification, keep 40% of triangles; KHR_mesh_quantization",
+    "res11": "WebP textures (cap 128 px); meshopt sloppy simplification, keep 25% of triangles; KHR_mesh_quantization",
+    "res12": "WebP textures (cap 64 px); meshopt sloppy simplification, keep 12% of triangles; KHR_mesh_quantization"
+  },
+  "versions": [
+    {
+      "label": "res08",
+      "file": "goodnight-building6-res08-384px.glb",
+      "texture_max_px": 384,
+      "texture_format": "WebP",
+      "mesh_triangles_kept_share": 0.9,
+      "mesh_simplifier": "meshopt sloppy",
+      "quantized": true,
+      "bytes": 21823072,
+      "size_mb": 21.82,
+      "md5": "4520e788d12c9aa13c84061be133864a",
+      "triangles": 1074674,
+      "unique_mesh_objects": 692,
+      "floors_share_meshes": true,
+      "validator_errors": 0,
+      "validator_warnings": 0
+    },
+    {
+      "label": "res09",
+      "file": "goodnight-building6-res09-256px.glb",
+      "texture_max_px": 256,
+      "texture_format": "WebP",
+      "mesh_triangles_kept_share": 0.75,
+      "mesh_simplifier": "meshopt sloppy",
+      "quantized": true,
+      "bytes": 18616612,
+      "size_mb": 18.62,
+      "md5": "49251e80933405c4c33ba234b4082d2f",
+      "triangles": 946411,
+      "unique_mesh_objects": 691,
+      "floors_share_meshes": true,
+      "validator_errors": 0,
+      "validator_warnings": 0
+    },
+    {
+      "label": "res10",
+      "file": "goodnight-building6-res10-192px.glb",
+      "texture_max_px": 192,
+      "texture_format": "WebP",
+      "mesh_triangles_kept_share": 0.4,
+      "mesh_simplifier": "meshopt sloppy",
+      "quantized": true,
+      "bytes": 10931148,
+      "size_mb": 10.93,
+      "md5": "6900ed109410ab6414ff422e31c4e93d",
+      "triangles": 586374,
+      "unique_mesh_objects": 614,
+      "floors_share_meshes": true,
+      "validator_errors": 0,
+      "validator_warnings": 0
+    },
+    {
+      "label": "res11",
+      "file": "goodnight-building6-res11-128px.glb",
+      "texture_max_px": 128,
+      "texture_format": "WebP",
+      "mesh_triangles_kept_share": 0.25,
+      "mesh_simplifier": "meshopt sloppy",
+      "quantized": true,
+      "bytes": 7646660,
+      "size_mb": 7.65,
+      "md5": "bb5609b797d8722b15192365a62c9571",
+      "triangles": 410030,
+      "unique_mesh_objects": 543,
+      "floors_share_meshes": true,
+      "validator_errors": 0,
+      "validator_warnings": 0
+    },
+    {
+      "label": "res12",
+      "file": "goodnight-building6-res12-64px.glb",
+      "texture_max_px": 64,
+      "texture_format": "WebP",
+      "mesh_triangles_kept_share": 0.12,
+      "mesh_simplifier": "meshopt sloppy",
+      "quantized": true,
+      "bytes": 3909060,
+      "size_mb": 3.91,
+      "md5": "012cf6b1b2fe93da9271492c326eb3f8",
+      "triangles": 192133,
+      "unique_mesh_objects": 377,
+      "floors_share_meshes": true,
+      "validator_errors": 0,
+      "validator_warnings": 0
+    },
+    {
+      "label": "res01",
+      "file": "goodnight-building6-res01-4096px.glb",
+      "texture_max_px": 4096,
+      "texture_format": "original PNG/JPEG",
+      "mesh_triangles_kept_share": 1,
+      "mesh_simplifier": "none",
+      "quantized": false,
+      "bytes": 121241996,
+      "size_mb": 121.24,
+      "md5": "8b76cea17e39221c3801146f5561e5a1",
+      "triangles": 1796015,
+      "unique_mesh_objects": 1038,
+      "floors_share_meshes": true,
+      "validator_errors": 0,
+      "validator_warnings": 0
+    },
+    {
+      "label": "res02",
+      "file": "goodnight-building6-res02-3072px.glb",
+      "texture_max_px": 3072,
+      "texture_format": "original PNG/JPEG",
+      "mesh_triangles_kept_share": 1,
+      "mesh_simplifier": "none",
+      "quantized": false,
+      "bytes": 121241996,
+      "size_mb": 121.24,
+      "md5": "8b76cea17e39221c3801146f5561e5a1",
+      "triangles": 1796015,
+      "unique_mesh_objects": 1038,
+      "floors_share_meshes": true,
+      "validator_errors": 0,
+      "validator_warnings": 0
+    },
+    {
+      "label": "res03",
+      "file": "goodnight-building6-res03-2048px.glb",
+      "texture_max_px": 2048,
+      "texture_format": "original PNG/JPEG",
+      "mesh_triangles_kept_share": 1,
+      "mesh_simplifier": "none",
+      "quantized": false,
+      "bytes": 121241996,
+      "size_mb": 121.24,
+      "md5": "8b76cea17e39221c3801146f5561e5a1",
+      "triangles": 1796015,
+      "unique_mesh_objects": 1038,
+      "floors_share_meshes": true,
+      "validator_errors": 0,
+      "validator_warnings": 0
+    },
+    {
+      "label": "res04",
+      "file": "goodnight-building6-res04-1536px.glb",
+      "texture_max_px": 1536,
+      "texture_format": "original PNG/JPEG",
+      "mesh_triangles_kept_share": 1,
+      "mesh_simplifier": "none",
+      "quantized": false,
+      "bytes": 121241996,
+      "size_mb": 121.24,
+      "md5": "8b76cea17e39221c3801146f5561e5a1",
+      "triangles": 1796015,
+      "unique_mesh_objects": 1038,
+      "floors_share_meshes": true,
+      "validator_errors": 0,
+      "validator_warnings": 0
+    },
+    {
+      "label": "res05",
+      "file": "goodnight-building6-res05-1024px.glb",
+      "texture_max_px": 1024,
+      "texture_format": "original PNG/JPEG",
+      "mesh_triangles_kept_share": 1,
+      "mesh_simplifier": "none",
+      "quantized": false,
+      "bytes": 121241996,
+      "size_mb": 121.24,
+      "md5": "8b76cea17e39221c3801146f5561e5a1",
+      "triangles": 1796015,
+      "unique_mesh_objects": 1038,
+      "floors_share_meshes": true,
+      "validator_errors": 0,
+      "validator_warnings": 0
+    },
+    {
+      "label": "res06",
+      "file": "goodnight-building6-res06-768px.glb",
+      "texture_max_px": 768,
+      "texture_format": "original PNG/JPEG",
+      "mesh_triangles_kept_share": 1,
+      "mesh_simplifier": "none",
+      "quantized": false,
+      "bytes": 100517812,
+      "size_mb": 100.52,
+      "md5": "8a2f6c7d568a142501a3e520818127b5",
+      "triangles": 1796015,
+      "unique_mesh_objects": 1038,
+      "floors_share_meshes": true,
+      "validator_errors": 0,
+      "validator_warnings": 0
+    },
+    {
+      "label": "res07",
+      "file": "goodnight-building6-res07-512px.glb",
+      "texture_max_px": 512,
+      "texture_format": "original PNG/JPEG",
+      "mesh_triangles_kept_share": 1,
+      "mesh_simplifier": "none",
+      "quantized": false,
+      "bytes": 83517268,
+      "size_mb": 83.52,
+      "md5": "1c8ac71a4fd295469fe63f2c11470d3c",
+      "triangles": 1796015,
+      "unique_mesh_objects": 1038,
+      "floors_share_meshes": true,
+      "validator_errors": 0,
+      "validator_warnings": 0
+    }
+  ],
+  "notes": [
+    "res01-res05 are byte-identical in content: all source textures are 1024 px or smaller, so caps above 1024 change nothing.",
+    "Mesh simplification starts at res08. In res08-res12 small mesh pieces can disappear completely: unique mesh objects fall from 1,039 (master) to the counts listed per version.",
+    "One 16-triangle primitive is removed by the packing step in every version (master 1,796,031 triangles, res01 1,796,015).",
+    "Floor copies share the same mesh objects in every version (checked).",
+    "Source for the existing test settings: the 256/192/128/64 px test files reproduce byte-for-byte with these settings."
+  ],
+  "watermark_or_extra_content": "none added",
+  "source_master": "building6-master.glb (md5 9c2491ec6937f19155f9d9759fad5126)"
+}

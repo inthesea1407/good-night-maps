@@ -1,0 +1,44 @@
+LICENCES AND CREDITS - f4 abandoned farm (Unity level)
+
+All 12 rooms and the well come from Sketchfab models. The models listed below are licensed under
+Creative Commons Attribution 4.0 International (CC BY 4.0). Full licence text:
+https://creativecommons.org/licenses/by/4.0/
+
+You must keep these credits when you use or publish the level.
+
+room_1   Old Victorian House Hallway Diorama - Braeden Wylam (bmwylam)
+         https://sketchfab.com/3d-models/3345600555b74719a68a0477451a7303
+room_2   Log Cabin Interior - ollimoisio
+         https://sketchfab.com/3d-models/b53e349e8e0e4714b4a40c02e9a411c9
+room_3   Abandoned Kitchen - Katydid
+         https://sketchfab.com/3d-models/3debf71a414f4c189512cf1272d92554
+room_4   Old London-y room - Huzzah146
+         https://sketchfab.com/3d-models/828d2fd27cf44968aee65191b31f444c
+room_5   Dustlit_Storeroom - mxxn (Yasmeen_Alia)
+         https://sketchfab.com/3d-models/b5cfc8dc95e1426cb51ab66b1eeac843
+         Note: the file name suggests this mesh was made with AI tools (Meshy).
+room_6   The Bathroom (Free) - Evan
+         https://sketchfab.com/3d-models/d5e5035dda434b8d9beaa7271f1c85fc
+room_7   Old Room - Hansalex
+         https://sketchfab.com/3d-models/6173a3c88c384f768dfc80967b6527b4
+room_8   Medieval Blacksmith Interior - AnyRPG
+         https://sketchfab.com/3d-models/460f621740b64030b60a455c2e2b21ae
+         (This model is also CC0 on OpenGameArt.)
+room_9   Barn - Erai
+         https://sketchfab.com/3d-models/87b8e3b6b2724a28a263ffd3dbec1616
+room_10  Observation Road Cold Cellar - unchartedlancaster
+         https://sketchfab.com/3d-models/a0f8080595d4493981311cc6e5b5d521
+room_11  Farmyard Scene - Dan Millar
+         https://sketchfab.com/3d-models/2b80a005629648ab9a1934586b0f7882
+well     Old Well with Hanging Bucket - Glowbox 3D
+         https://sketchfab.com/3d-models/7fa29793eff14a7587ee0af15446a675
+         Licence note: this model's notice forbids use of the model as a generative-AI
+         training dataset. Using it in a game is not restricted by that notice.
+room_12  Old Mansion Hallway - ljdosher
+         https://sketchfab.com/3d-models/8cd1f363993f4aa094da3c2dc8995772
+
+Licence: CC BY 4.0 for all of the above, at https://creativecommons.org/licenses/by/4.0/
+Changes made: each room was moved as a whole and turned by multiples of 90 degrees so its entrance faces
+the courtyard (room_11). Rooms 3, 4, 7 and 11 were scaled to 1/100 and the well to 1/1000, because their units
+are not metres. No room mesh or texture was edited or downscaled. The connectors, ground, outer fence and
+collider boxes are plain new boxes made for this level (no third-party assets).
