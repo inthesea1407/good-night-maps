@@ -1,0 +1,22 @@
+name: maps-v1
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          B1=https://filebin.net/goodnight-building6-29dec26-3ac5a4
+          B2=https://filebin.net/farm-f4-tiers2-80313
+          gh release create maps-v1 -R "$GITHUB_REPOSITORY" -t "GOOD NIGHT maps v1" -n "GOOD NIGHT map files. No sign-in needed." || true
+          for u in "$B1/goodnight-building6-res07-512px.glb" "$B2/f4_map_tier12.glb" "$B2/f4_map_tier08.glb" "$B2/f4_map_tier07.glb" "$B2/f4_map_tier05.glb"; do
+            f=$(basename "$u")
+            curl -fsSL --retry 3 -o "$f" "$u"
+            gh release upload maps-v1 "$f" -R "$GITHUB_REPOSITORY" --clobber
+          done
+          sha256sum *.glb
